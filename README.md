@@ -37,7 +37,6 @@ O conteúdo aborda curiosidades, história e detalhes sobre o mascote e o sistem
 
 - HTML5
 - CSS3
-- Media Queries
 - Layout Responsivo
 - Imagens e ícones com elemento de navegação
 - Iframe
@@ -80,9 +79,9 @@ Não é necessário instalar nenhuma dependência.
 
 ## 🖥️ Uso / Funcionalidades
 
-- Ícones clicáveis que levam a diferentes perfies de redes sociais
-- Layout limpo e organizado
-- Responsivo para visualização em dispositivos móveis e desktop
+- Exibição de textos e imagens informativas sobre Android
+- Navegação simples em uma página estática
+- Layout responsivo para desktop e mobile
 
 **Ideal para:**
 
